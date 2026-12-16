@@ -1,9 +1,12 @@
+
+
 import java.util.Random;
 import java.util.Scanner;
 
 public class LAIA {
 
     public static void main(String[] args) {
+        System.out.println("¡Bienvenido al juego de los barcos!");
         char[][] taulell = new char[4][4];
         Random rand = new Random();
         Scanner sc = new Scanner(System.in);
